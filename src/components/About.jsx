@@ -15,7 +15,11 @@ export default function About() {
         <FaUser /> About Me
       </h2>
       <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-I am Willis Ouma Otako, a full-stack developer specializing in the MERN stack (MongoDB, Express, React, Node.js). I build modern, responsive, and interactive web applications, including the Eunam Pharmacy Management System, where I developed inventory management, sales tracking, and reporting features. My focus is creating clean, scalable code with intuitive user experiences that turn ideas into practical, high-performing web solutions.
+I am Willis Ouma Otako, a full-stack developer specializing in TypeScript and the MERN stack (MongoDB, Express, React, Node.js), with strong experience in PostgreSQL. I build modern, scalable, and responsive web applications with robust backend architecture, clean frontend interfaces, and efficient database design.
+
+I have developed systems such as pharmacy management platforms, multi-branch POS systems, and web automation tools, focusing on performance, reliability, and real-world business use cases. My work includes designing and managing cloud-deployed applications on AWS, Google Cloud, and Azure, ensuring scalability, security, and high availability.
+
+My focus is writing clean, maintainable TypeScript code, building backend services, APIs, and full-stack applications that turn ideas into practical, high-performing software solutions.
 
       </p>
     </motion.section>
