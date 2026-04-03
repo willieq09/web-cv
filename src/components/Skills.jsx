@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FaTools } from "react-icons/fa";
 
 export default function Skills() {
-  const skills = ["React", "JavaScript", "TailwindCSS", "Node.js", "Express", "MongoDB"];
+  const skills = ["React", "JavaScript", "TypeScript", "TailwindCSS", "Node.js", "Express", "PostgreDb", "MongoDB"];
 
   return (
     <motion.section
